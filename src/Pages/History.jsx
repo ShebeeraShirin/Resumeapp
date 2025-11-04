@@ -2,8 +2,8 @@ import { Box, Paper } from '@mui/material'
 import React, { useEffect, useState } from 'react'
 import { MdDelete } from 'react-icons/md'
 import { Link } from 'react-router-dom'
-import { getHistoryAPI } from '../Services/allAPI'
-import { deleteHistoryAPI } from '../Services/allAPI'
+import { getHistoryAPI } from '../services/allAPI'
+import { deleteHistoryAPI } from '../services/allAPI'
 
 
 function History() {

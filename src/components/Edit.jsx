@@ -6,7 +6,7 @@ import Typography from '@mui/material/Typography';
 import Modal from '@mui/material/Modal';
 import { TextField } from '@mui/material';
 import { RxCross1 } from "react-icons/rx";
-import { editResumeAPI, getResumeAPI } from '../Services/allAPI';
+import { editResumeAPI, getResumeAPI } from '../services/allAPI';
 
 
 

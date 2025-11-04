@@ -9,7 +9,8 @@ import TextField from '@mui/material/TextField';
 import { Stack } from '@mui/material';
 import { RxCross1 } from "react-icons/rx";
 import swal from 'sweetalert';
-import { addResumeAPI } from '../Services/allAPI';
+import { addResumeAPI } from '../services/allAPI';
+
 
 
 

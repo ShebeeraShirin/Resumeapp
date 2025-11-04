@@ -11,7 +11,7 @@ import Edit from './Edit';
 import html2canvas from 'html2canvas';
 import { jsPDF } from "jspdf";
 import { useState } from 'react';
-import { addDownloadHistoryAPI } from '../Services/allAPI';
+import { addDownloadHistoryAPI } from '../services/allAPI';
 
 
 
